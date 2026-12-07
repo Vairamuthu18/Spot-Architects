@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spot-architects.vercel.app/sitemap.xml
